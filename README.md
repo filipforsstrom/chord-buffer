@@ -1,3 +1,5 @@
+
+
 # Chord Buffer
 
 Chord arppegio with a basic FM synth inspired by analog shift register. Built with Synthux Academys Simple Touch but can be used standalone with a Daisy Seed and midi.
@@ -28,5 +30,5 @@ preferable use the [Synthux Academy Simple Touch](https://synthuxacademy.com/pro
 
 1. Follow Electro Smiths guide on how to [setup your development environment](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment)
 2. Clone this repo
-3. `export DAISYEXAMPLES_PATH` with the path to your DaisyExamples directory
+3. Set `DAISYEXAMPLES_PATH` to the path to your DaisyExamples directory: `export DAISYEXAMPLES_PATH=/path/to/DaisyExamples`
 4. Run task `build_and_program_dfu` to build and upload to your Daisy Seed
